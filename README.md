@@ -12,7 +12,7 @@
 
 <a href="https://github.com/NaufalArdiansyah12/app-mobile-psikolog"><img width="49%" src="cards/mobile.svg" alt="Psikolog — Dart"/></a> <a href="https://github.com/NaufalArdiansyah12/app-pengaduan"><img width="49%" src="cards/report.svg" alt="Pengaduan — PHP"/></a>
 
-![Project timeline by repository creation date](cards/timeline.svg)
+![Repository creation dates — Psikolog (29 Sep 2026), Pengaduan (01 Dec 2026), E-Voting (03 Dec 2026), Kelola Buku (14 Dec 2026)](cards/timeline.svg)
 
 <details>
 <summary>About these numbers</summary>
