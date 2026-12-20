@@ -214,58 +214,8 @@ def render(days, repos, followers, commits, opened, reviewed):
     return svg(976,s), svg(875,t)
 
 
-def contribution_graph(days):
-    """Use one column per Sunday-based week and keep future dates empty."""
-    end = max(days)
-    jan = end.replace(month=1, day=1)
-    offset = jan.isoweekday() % 7
-    colors = ['#32323f', LILAC, PINK, ORANGE, LIME]
-    elements = [
-        box(0, 0, 1000, 352, INK),
-        text(36, 55, 'CONTRIBUTIONS', 26, WHITE, True),
-        text(962, 55, end.strftime('%d %b %Y').upper(), 22, LIME, True, True),
-    ]
-    for month in range(1, 13):
-        first = jan.replace(month=month)
-        col = ((first-jan).days + offset) // 7
-        elements.append(text(43+17*col, 106, calendar.month_abbr[month], 20, WHITE, True))
-    for day, count in sorted(days.items()):
-        col, row = divmod((day-jan).days + offset, 7)
-        cell = box(43+17*col, 126+17*row, 14, 14, colors[min(count, 4)], 3)
-        elements.append(f'<g><title>{day}: {count}</title>{cell}</g>')
-    elements.append(text(42, 307, f'{sum(days.values())} contributions', 27, WHITE))
-    for i, color in enumerate(colors):
-        x = 600 + 74*i
-        elements.extend([box(x, 289, 19, 19, color, 4),
-                         text(x+26, 306, '4+' if i == 4 else i, 20, WHITE, True)])
-
-    # Follow the full calendar in a continuous serpentine loop.
-    # The return segment runs outside the grid so the snake never jumps.
-    points = [(50 if (r + side) % 2 == 0 else 951, 133 + r*17)
-              for r in range(7) for side in (0, 1)]
-    points.extend([(975, 235), (975, 261), (24, 261), (24, 133)])
-    route = 'M' + ' L'.join(f'{x-50} {y-133}' for x, y in points) + ' Z'
-    length = sum(abs(x-u)+abs(y-v) for (x,y),(u,v)
-                 in zip(points, points[1:]+points[:1]))
-    elements.extend([
-        '<style>@media (prefers-reduced-motion: reduce){.snake{display:none}}</style>',
-        '<g class="snake" transform="translate(50 133)">',
-        f'<path d="{route}" fill="none" stroke="{LIME}" stroke-width="12" '
-        f'stroke-linecap="round" stroke-dashoffset="92" stroke-dasharray="92 {length-92}">'
-        f'<animate attributeName="stroke-dashoffset" from="92" to="{92-length}" '
-        'dur="48s" repeatCount="indefinite"/></path>',
-        f'<g><animateMotion path="{route}" dur="48s" repeatCount="indefinite" rotate="auto"/>',
-        box(-10, -10, 23, 20, LIME, 7),
-        '<circle cx="6" cy="-4" r="2.3"/><circle cx="6" cy="4" r="2.3"/></g></g>'
-    ])
-    return svg(352, elements)
-
-
 if __name__ == '__main__':
     today = datetime.now(ZoneInfo('Asia/Jakarta')).date()
-    data = collect(today)
-    stats, activity = render(*data)
-    graph = contribution_graph(data[0])
-    (CARDS/'contributions.svg').write_text(graph, encoding='utf-8')
+    stats, activity = render(*collect(today))
     (CARDS/'stats.svg').write_text(stats,encoding='utf-8')
     (CARDS/'activity.svg').write_text(activity,encoding='utf-8')
