@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="875" viewBox="0 0 1000 875"><g font-weight="bold">
+<rect x="0" y="0" width="1000" height="875" rx="24" fill="#111116"/>
+<text x="36" y="63" fill="#faf9f4" font-family="monospace" font-size="26" text-anchor="start">TOP REPOS</text>
+<text x="963" y="63" fill="#c3b4ff" font-family="monospace" font-size="21" text-anchor="end">BY PUBLIC COMMITS</text>
+<rect x="20" y="96" width="472" height="127" rx="24" fill="#23232b"/>
+<text x="42" y="143" fill="#faf9f4" font-family="Arial, sans-serif" font-size="33" text-anchor="start">app-gym-member</text>
+<text x="42" y="193" fill="#dcff44" font-family="monospace" font-size="21" text-anchor="start">13 COMMITS</text>
+<rect x="214" y="177" width="246" height="15" rx="6" fill="#41414a"/>
+<rect x="214" y="177" width="246" height="15" rx="6" fill="#dcff44"/>
+<rect x="508" y="96" width="472" height="127" rx="24" fill="#23232b"/>
+<text x="530" y="143" fill="#faf9f4" font-family="Arial, sans-serif" font-size="33" text-anchor="start">app-mobile-psikolog</text>
+<text x="530" y="193" fill="#ff74ac" font-family="monospace" font-size="21" text-anchor="start">13 COMMITS</text>
+<rect x="702" y="177" width="246" height="15" rx="6" fill="#41414a"/>
+<rect x="702" y="177" width="246" height="15" rx="6" fill="#ff74ac"/>
+<rect x="20" y="239" width="472" height="127" rx="24" fill="#23232b"/>
+<text x="42" y="286" fill="#faf9f4" font-family="Arial, sans-serif" font-size="33" text-anchor="start">Nebeng-fullstack</text>
+<text x="42" y="336" fill="#c3b4ff" font-family="monospace" font-size="21" text-anchor="start">11 COMMITS</text>
+<rect x="214" y="320" width="246" height="15" rx="6" fill="#41414a"/>
+<rect x="214" y="320" width="208" height="15" rx="6" fill="#c3b4ff"/>
+<rect x="508" y="239" width="472" height="127" rx="24" fill="#23232b"/>
+<text x="530" y="286" fill="#faf9f4" font-family="Arial, sans-serif" font-size="31" text-anchor="start">app-absensi-karyawan</text>
+<text x="530" y="336" fill="#ff7039" font-family="monospace" font-size="21" text-anchor="start">6 COMMITS</text>
+<rect x="702" y="320" width="246" height="15" rx="6" fill="#41414a"/>
+<rect x="702" y="320" width="114" height="15" rx="6" fill="#ff7039"/>
+<rect x="20" y="384" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="42" y="457" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">44</text>
+<text x="42" y="498" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">Active days</text>
+<rect x="345" y="384" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="367" y="457" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">7</text>
+<text x="367" y="498" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">PRs opened</text>
+<rect x="670" y="384" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="692" y="457" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">0</text>
+<text x="692" y="498" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">PRs reviewed</text>
+<rect x="20" y="539" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="42" y="612" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">1</text>
+<text x="42" y="653" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">Followers</text>
+<rect x="345" y="539" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="367" y="612" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">29</text>
+<text x="367" y="653" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">Public repos</text>
+<rect x="670" y="539" width="310" height="140" rx="24" fill="#23232b"/>
+<text x="692" y="612" fill="#dcff44" font-family="Arial, sans-serif" font-size="61" text-anchor="start">5</text>
+<text x="692" y="653" fill="#faf9f4" font-family="Arial, sans-serif" font-size="26" text-anchor="start">Peak · 25 Sep</text>
+<rect x="20" y="695" width="960" height="160" rx="24" fill="#c3b4ff"/>
+<text x="46" y="740" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">CODING RHYTHM</text>
+<text x="44" y="811" fill="#111116" font-family="Arial, sans-serif" font-size="48" text-anchor="start">Weekday builder</text>
+<text x="950" y="756" fill="#111116" font-family="Arial, sans-serif" font-size="28" text-anchor="end">93 weekday</text>
+<text x="950" y="802" fill="#111116" font-family="Arial, sans-serif" font-size="28" text-anchor="end">14 weekend</text>
+</g></svg>

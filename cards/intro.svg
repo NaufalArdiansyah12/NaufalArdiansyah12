@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<rect width="100%" height="100%" rx="26" fill="#111116"/>
+<g font-family="Arial, sans-serif" font-weight="bold">
+<g fill="#faf9f4">
+<text x="46" y="63" font-family="monospace" font-size="22" letter-spacing="2" fill="#dfff46">@NAUFALARDIANSYAH12</text>
+<g font-size="102" letter-spacing="-6">
+<text x="40" y="182">Naufal</text>
+<text x="40" y="270" fill="#dfff46">Ardiansyah</text></g>
+<text x="46" y="332" font-size="30">Web &amp; Mobile Developer</text>
+<path d="M46 391H954" stroke="#77777b"/>
+<text x="46" y="446" font-family="monospace" font-size="23" letter-spacing="3">GITHUB ACTIVITY</text>
+<path d="M938 414v32m-13-13 13 13 13-13" stroke="white" stroke-width="4" fill="none"/>
+</g>
+<g transform="translate(792 200) rotate(9)" stroke="#111116" stroke-width="7" stroke-linejoin="round">
+<circle r="160" fill="#3732ff"/>
+<path d="M-130 114h256l25 34h-302z" fill="#ff6834"/>
+<rect x="-118" y="-119" width="236" height="232" rx="26" fill="#ff76ab"/>
+<rect x="-96" y="-97" width="192" height="151" rx="27" fill="#16161c"/>
+<path d="M-33-56v20m66-20v20M-40-6Q0 46 40-6" stroke="#e0ff46" stroke-width="13" fill="none" stroke-linecap="round"/>
+<circle cx="-79" cy="82" r="10" fill="#dfff46"/>
+<path d="M16 82h78M-80 132H80" stroke-width="10"/>
+</g>
+<path d="M652 32Q655 80 701 83Q655 86 652 134Q649 86 603 83Q649 80 652 32" fill="#dfff46"/>
+<path d="M923 228Q927 279 975 282Q927 285 923 336Q919 285 871 282Q919 279 923 228" fill="white"/>
+</g></svg>

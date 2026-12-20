@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="417" viewBox="0 0 1000 417"><g font-weight="bold">
+<rect x="0" y="0" width="1000" height="417" rx="24" fill="#111116"/>
+<text x="36" y="61" fill="#faf9f4" font-family="monospace" font-size="26" text-anchor="start">PROJECT TIMELINE</text>
+<text x="960" y="61" fill="#c3b4ff" font-family="monospace" font-size="21" text-anchor="end">REPO CREATED</text>
+<rect x="54" y="128" width="3" height="225" rx="1" fill="#faf9f4"/>
+<rect x="42" y="114" width="27" height="27" rx="14" fill="#c3b4ff"/>
+<text x="99" y="137" fill="#faf9f4" font-family="Arial, sans-serif" font-size="35" text-anchor="start">Psikolog</text>
+<text x="960" y="137" fill="#c3b4ff" font-family="monospace" font-size="26" text-anchor="end">29 SEP 2026</text>
+<rect x="42" y="189" width="27" height="27" rx="14" fill="#ff7039"/>
+<text x="99" y="212" fill="#faf9f4" font-family="Arial, sans-serif" font-size="35" text-anchor="start">Pengaduan</text>
+<text x="960" y="212" fill="#ff7039" font-family="monospace" font-size="26" text-anchor="end">01 DEC 2026</text>
+<rect x="42" y="264" width="27" height="27" rx="14" fill="#ff74ac"/>
+<text x="99" y="287" fill="#faf9f4" font-family="Arial, sans-serif" font-size="35" text-anchor="start">E-Voting</text>
+<text x="960" y="287" fill="#ff74ac" font-family="monospace" font-size="26" text-anchor="end">03 DEC 2026</text>
+<rect x="42" y="339" width="27" height="27" rx="14" fill="#dcff44"/>
+<text x="99" y="362" fill="#faf9f4" font-family="Arial, sans-serif" font-size="35" text-anchor="start">Kelola Buku</text>
+<text x="960" y="362" fill="#dcff44" font-family="monospace" font-size="26" text-anchor="end">14 DEC 2026</text>
+</g></svg>
