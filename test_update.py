@@ -29,3 +29,22 @@ class ProfileTests(unittest.TestCase):
             for card in render({date(2027, 1, 1): 0}, [], 0, commits, 0, 0):
                 ElementTree.fromstring(card)
                 self.assertNotIn('2026', card)
+
+
+class GraphTests(unittest.TestCase):
+    def test_grid_and_animation(self):
+        from update import contribution_graph
+        start = date(2028, 1, 1)
+        days = {start + timedelta(days=i): i % 6 for i in range(366)}
+        graph = ElementTree.fromstring(contribution_graph(days))
+        self.assertEqual(len(graph.findall('.//{*}title')), 366)
+        self.assertEqual(graph.findall('.//{*}title')[-1].text, '2028-12-31: 5')
+        motion = graph.find('.//{*}animateMotion')
+        self.assertEqual(motion.get('path'), graph.find('.//{*}path').get('d'))
+        self.assertEqual(motion.get('dur'), graph.find('.//{*}animate').get('dur'))
+
+    def test_new_year(self):
+        from update import contribution_graph
+        graph = contribution_graph({date(2027, 1, 1): 0})
+        self.assertIn('0 contributions', graph)
+        self.assertEqual(graph.count('<title>'), 1)

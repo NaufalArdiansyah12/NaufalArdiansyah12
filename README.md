@@ -4,6 +4,8 @@
 
 [![Top repositories, pull requests and coding rhythm](cards/activity.svg)](https://github.com/NaufalArdiansyah12?tab=repositories)
 
+![Daily GitHub contributions with an animated lime snake](cards/contributions.svg)
+
 ![Tech stack — TypeScript, JavaScript, PHP, Dart, React, Laravel, Flutter, Express, Node.js, MySQL, Vite, Tailwind CSS](cards/stack.svg)
 
 ![Selected projects](cards/heading.svg)
