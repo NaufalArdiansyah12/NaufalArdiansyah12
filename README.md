@@ -4,6 +4,8 @@
 
 [![Top repositories, pull requests and coding rhythm](cards/activity.svg)](https://github.com/NaufalArdiansyah12?tab=repositories)
 
+![Tech stack — TypeScript, JavaScript, PHP, Dart, React, Laravel, Flutter, Express, Node.js, MySQL, Vite, Tailwind CSS](cards/stack.svg)
+
 ![Selected projects](cards/heading.svg)
 
 <a href="https://github.com/NaufalArdiansyah12/app-kelola-buku"><img width="49%" src="cards/books.svg" alt="Kelola Buku — TypeScript"/></a> <a href="https://github.com/NaufalArdiansyah12/app-evoting"><img width="49%" src="cards/vote.svg" alt="E-Voting — JavaScript"/></a>
