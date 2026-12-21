@@ -3,11 +3,11 @@
 <rect x="20" y="20" width="588" height="322" rx="24" fill="#dcff44"/>
 <rect x="624" y="20" width="356" height="322" rx="24" fill="#ff74ac"/>
 <text x="48" y="68" fill="#111116" font-family="monospace" font-size="25" text-anchor="start">CONTRIBUTIONS</text>
-<text x="44" y="185" fill="#111116" font-family="Arial, sans-serif" font-size="119" text-anchor="start">111</text>
+<text x="44" y="185" fill="#111116" font-family="Arial, sans-serif" font-size="119" text-anchor="start">113</text>
 <text x="650" y="68" fill="#111116" font-family="monospace" font-size="25" text-anchor="start">LONGEST STREAK</text>
 <text x="644" y="191" fill="#111116" font-family="Arial, sans-serif" font-size="126" text-anchor="start">4</text>
 <text x="650" y="239" fill="#111116" font-family="Arial, sans-serif" font-size="34" text-anchor="start">days in a row</text>
-<text x="650" y="306" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">CURRENT  /  1 DAY</text>
+<text x="650" y="306" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">CURRENT  /  0 DAYS</text>
 <rect x="49" y="259" width="33" height="24" rx="4" fill="#a4be31"/>
 <text x="58" y="316" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">J</text>
 <rect x="94" y="254" width="33" height="29" rx="4" fill="#a4be31"/>
@@ -30,7 +30,7 @@
 <text x="463" y="316" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">O</text>
 <rect x="499" y="254" width="33" height="29" rx="4" fill="#a4be31"/>
 <text x="508" y="316" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">N</text>
-<rect x="544" y="233" width="33" height="50" rx="4" fill="#a4be31"/>
+<rect x="544" y="228" width="33" height="55" rx="4" fill="#a4be31"/>
 <text x="553" y="316" fill="#111116" font-family="monospace" font-size="22" text-anchor="start">D</text>
 <rect x="20" y="358" width="310" height="230" rx="24" fill="#c3b4ff"/>
 <text x="44" y="405" fill="#111116" font-family="monospace" font-size="24" text-anchor="start">BEST MONTH</text>
@@ -63,5 +63,5 @@
 <text x="381" y="810" fill="#faf9f4" font-family="Arial, sans-serif" font-size="25" text-anchor="start">Other 32%</text>
 <rect x="38" y="856" width="924" height="2" rx="0" fill="#46464e"/>
 <text x="38" y="918" fill="#dcff44" font-family="monospace" font-size="23" text-anchor="start">ACTIVITY</text>
-<text x="962" y="918" fill="#faf9f4" font-family="monospace" font-size="23" text-anchor="end">01 JAN – 20 DEC 2026</text>
+<text x="962" y="918" fill="#faf9f4" font-family="monospace" font-size="23" text-anchor="end">01 JAN – 21 DEC 2026</text>
 </g></svg>
